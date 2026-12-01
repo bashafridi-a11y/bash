@@ -4,7 +4,7 @@ Story music video for **"patty she"**, a Pashto ghazal by Khatir Afridi (track b
 
 - `patty_she_animated.mp4` — the finished video (1080p, 3:27, compressed for GitHub)
 - `scenes/` — cover art plus the four OpenArt scene images, one per couplet (free-plan watermark)
-- `clips/` — HeyGen animations of scenes 1, 3 and 4 (free-plan watermark)
+- `clips/` — HeyGen animations of all four scenes (free-plan watermark; scene 2 trimmed to skip a leftover OpenArt logo)
 - `lyrics/` — Pashto lines (`p*.txt`), English lines (`e*.txt`) and title cards
 - `story.sh` — builds the story video with ffmpeg
 - `render.sh` — builds the simple cover-art visualizer version
@@ -21,5 +21,4 @@ Scene start times (in seconds) are in `SEGS` and `STARTS` in `story.sh`. If a fi
 
 ## To do
 
-- Animate scene 2 (mountain path) once the HeyGen allowance resets.
 - Check the English meanings and scene timings.
